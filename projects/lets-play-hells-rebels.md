@@ -143,6 +143,10 @@ scenes.
 
 - [Scene 16][36]: Spending our XP!
 
+### Adventure 02
+
+- [Scene 01][44]: A few weeks of strategic play between adventure plots.
+
 [1]: {{ "/2023/07/08/lets-play-hells-rebels.html" | relative_url }}
 [2]: {{ "/2023/07/11/underwater-dungeon-fantasy.html" | relative_url }}
 [3]: {{ "/2023/07/22/lphr-fiends.html" | relative_url }}
@@ -186,3 +190,4 @@ scenes.
 [41]: {{ "/2026/10/31/lphr-rosalia-02.html" | relative_url }}
 [42]: {{ "/2026/11/02/lphr-urist-02.html" | relative_url }}
 [43]: {{ "/2026/11/14/lphr-rebellion-rules.html" | relative_url }}
+[44]: {{ "/2026/12/02/lphr-scene-0201.html" | relative_url }}
