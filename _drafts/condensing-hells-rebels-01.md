@@ -108,7 +108,7 @@ After Rexus deciphers the documents, a process the PCs can help speed up, we go
 into **Hocus' Phantasmagorium** as the [big capstone delve][3] of the
 volume. This remains mostly as-is.
 
-## Conclusion
+## What I'd Do
 
 As I mentioned back in [part 1 of the Let's Read][1], I'm in favor of using
 250-point delvers to start with, but scaling the challenges as if they were for
@@ -124,6 +124,21 @@ take about 5-6 sessions to run through. A single session for Part 1, 1 or 2 for
 part 2, and the rest for part 3 since it's a bigger dungeon crawl.
 
 
+## What I Actually Did
+
+In [my own solo playthrough][4] of this adventure I did start with 250 point
+delvers, though the actual play went much slower than you'd expect because I was
+preparing and playing solo as I had both time and willingness.
+
+I ended up not pulling the Temple Hill Slasher mission from adventure 2 into
+this one, though I did introduce the PCs to Lady Mialari as an equipment
+supplier. The PCs also met Hetamon Haace, though they don't know who he really
+is yet. I didn't have an explicit scene where they get introduced to Chok,
+though we can consider it happened over the course of the several bouts of
+shopping they did.
+
+
 [1]: {{ "/2017/05/10/hells-rebels-adventure-1.md" | relative_url }}
 [2]: {{ "/2017/05/27/hells-rebels-adventure-1-part-2.md" | relative_url }}
 [3]: {{ "/2017/06/21/hells-rebels-adventure-1-part-3.md" | relative_url }}
+[4]: {{ "/projects/lets-play-hells-rebels/" | relative_url }}
