@@ -5,9 +5,260 @@
     <description>Octopus Carnival posts categorized as "GURPS"</description>
     <link>https://bira.github.io/octopus-carnival/</link>
     <atom:link href="https://bira.github.io/octopus-carnival/feed.gurps.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 02 Dec 2026 20:42:18 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 20:42:18 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 19:45:25 +0000</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:45:25 +0000</lastBuildDate>
     <generator>Jekyll v3.10.0</generator>
+    
+      <item>
+        <title>Let&apos;s Read DFRPG Exploits: Chapter 2, Part 2</title>
+        <description>&lt;p&gt;This post is part of a series! Click &lt;a href=&quot;/octopus-carnival/projects/lets-read-dfrpg/&quot;&gt;here&lt;/a&gt; to see the rest.&lt;/p&gt;
+
+&lt;p&gt;Chapter 2 so far has covered what you do in town before setting out to the
+dungeon, and after you return. But now we move into The Thing Itself, as they
+say.&lt;/p&gt;
+
+&lt;h1 id=&quot;in-the-dungeon&quot;&gt;In the Dungeon&lt;/h1&gt;
+
+&lt;p&gt;As anyone who played other games in the genre probably knows, there’s an art to
+delving a dungeon. PCs could just run around willy-nilly fighting everything
+they see, but if you’re playing &lt;em&gt;this&lt;/em&gt; game and not one of the Diablos you
+presumably want to be a little more methodical about it. This section will tell
+you how.&lt;/p&gt;
+
+&lt;h2 id=&quot;exploration&quot;&gt;Exploration&lt;/h2&gt;
+
+&lt;p&gt;From the point of view of the &lt;em&gt;characters&lt;/em&gt;, this makes up the bulk of their time
+in the dungeon, as a fight only takes a few seconds. This section gives us a
+selection of best exploration practices and the rules for them.&lt;/p&gt;
+
+&lt;h3 id=&quot;mapping&quot;&gt;Mapping&lt;/h3&gt;
+
+&lt;p&gt;Traditionally, the GM only describes what the characters perceive as they wander
+the dungeon, and the players use that to draw a map. In DFRPG, they can only do
+that if one of the &lt;em&gt;characters&lt;/em&gt; is also mapping. For this, they need the paper
+and writing utensils from the gear chapter in Adventurers, a suitable light
+source, and the Cartography skill. The skill is there as a sort of backup - if
+the players think the map they drew looks nonsensical, a roll against the skill
+can earn some advice from the GM on what they did wrong.&lt;/p&gt;
+
+&lt;h3 id=&quot;light-sources&quot;&gt;Light Sources&lt;/h3&gt;
+
+&lt;p&gt;Here we have the all-important light source rules to complement the information
+from the gear chapter. There are two types of light sources: radial, and tight
+beam.&lt;/p&gt;
+
+&lt;p&gt;A radial source illuminates a circle all around the bearer, or a semicircle in
+front of them depending on the exact item. They eliminate all darkness penalties
+out to their listed radius, and give a -3 penalty out to 3x that distance. After
+that, you use whatever the ambient darkness penalty is.&lt;/p&gt;
+
+&lt;p&gt;Torches, typical lanterns, lanterns, alchemical glow vials and most light
+spells are radial. We get a list here to recap, with those sources that don’t
+need any free hands to wield marked with an asterisk. Generally speaking, light
+equivalent to that of a candle has a 1 yard radius, torchlight or lanternlight
+has 2, and a maximum intensity Continual Light has 4. Spells are hands-free,
+including Flaming Weapon because you don’t need to drop your light source to
+draw your weapon…&lt;/p&gt;
+
+&lt;p&gt;A tight beam fully eliminates darkness penalties in a straight path 1 yard wide,
+out to the beam’s listed range. The only items here are the Bullseye Lantern,
+the Shield Lamp, and the Light Jet spell.&lt;/p&gt;
+
+&lt;h3 id=&quot;marching-order&quot;&gt;Marching Order&lt;/h3&gt;
+
+&lt;p&gt;The book recommends that the party establish three different orders: one for
+marching single-file down a narrow passage, one for marching two abreast in a
+standard Gygax-pattern dungeon corridor, and another for marching three abreast
+in spacious hallways.&lt;/p&gt;
+
+&lt;p&gt;There’s more to this section, but it’s all the usual common sense advice
+experienced players have been discussing for ages. Put someone that can detect
+traps in front, peope with polearms behind those with shorter weapons, argue
+endlessly about where to put the wizard, and so on.&lt;/p&gt;
+
+&lt;h3 id=&quot;secret-doors&quot;&gt;Secret Doors&lt;/h3&gt;
+
+&lt;p&gt;The book gives some classic examples of secret doors here, and explains they
+always require an active search to find. The GM makes a secret roll against the
+highest of the seacher’s Vision, Observation skill, or Perception-based
+Traps.&lt;/p&gt;
+
+&lt;p&gt;An additional roll might be required to operate the secret control that opens
+the door, though if it’s merely &lt;em&gt;concealed&lt;/em&gt; then you just need to find it, and
+opening it requires no test.&lt;/p&gt;
+
+&lt;h3 id=&quot;scouting-ahead-and-signaling&quot;&gt;Scouting Ahead and Signaling&lt;/h3&gt;
+
+&lt;p&gt;This is why you bring a Thief. We get rules for sneaking through the dungeon,
+observing monsters from a distance, and even following them to their lairs while
+staying unnoticed.&lt;/p&gt;
+
+&lt;p&gt;There’s a spell called Wizard Eye that might let a wizard do much of the same
+job, as it summons a tiny remote-controlled floating eye. But the wizard will
+often lack the actual skills used in the situations above, so they will have a
+harder time spotting traps and secret doors, reading monster lips to figure out
+what they’re talking about, and so on. Savvy wizards cast spells like
+Invisibility and Silence on the thief instead for maximum benefit.&lt;/p&gt;
+
+&lt;p&gt;The Gesture skill can be used to quickly and silently signal important
+information to the rest of the party (“stop”, “six monsters” and so on), and
+something like Mimicry (Bird Calls) might let them send pre-arranged signals
+from a longer distance away in an outdoor setting. Failing at those tests mean
+the party doesn’t get the message, though. And I would gladly interpret a
+critical failure to mean that the party misinterprets “dragon, go back” as “all
+clear, proceed”.&lt;/p&gt;
+
+&lt;h2 id=&quot;physical-feats&quot;&gt;Physical Feats&lt;/h2&gt;
+
+&lt;p&gt;This isn’t combat yet, that will get its own chapter. Rather, it covers most of
+the other physical stuff you might need to do in a dungeon. The rules here are a
+bit more detailed than the simple list of skills in the previous section, which
+I guess makes sense since these activities had more inherent tension to them.&lt;/p&gt;
+
+&lt;p&gt;There’s a box here about &lt;strong&gt;Extra Effort&lt;/strong&gt;, which can apply to many of these
+activities. You spend 1 FP and roll either against your Will, or against the
+Will-based score on the relevant skill. You add 5% per point of your Margin of
+Success to the distance jumped, weight lifted, or directly to ST depending on
+what the activity requires.&lt;/p&gt;
+
+&lt;h3 id=&quot;dungeon-parkour&quot;&gt;Dungeon Parkour&lt;/h3&gt;
+
+&lt;p&gt;This is the actual name of the section, and it starts with rules for common D&amp;amp;D
+activities like Balancing, Climbing, Jumping and then moves on to more elaborate
+maneuvers like Diving through a narrow opening, getting a Leg Up from a friend,
+Pull-Ups to ledges, Running Climbs (AKA Wall Jumps), Squeezing, Skidding,
+Swimming and Swinging (with bonus breath-holding rules in a box).&lt;/p&gt;
+
+&lt;p&gt;Anyone who has the right skills (mostly Climbing, Jumping, and Acrobatics, with
+a few extras here and there) can attempt any of these, though usually you’ll get
+penalties from encumbrance. By default, the Martial Artist and Thief are likely
+to be better at it since those skills are on their standard lists and they
+usually travel light.&lt;/p&gt;
+
+&lt;h3 id=&quot;muscle&quot;&gt;Muscle&lt;/h3&gt;
+
+&lt;p&gt;Sometimes the best way around a barrier is &lt;em&gt;through&lt;/em&gt;. Most of the feats in this
+section use your ST, Lifting ST (if greater) or Basic Lift as a basis. Sometimes
+you can supplement that with the Forced Entry skill, or Throwing. All of them
+are pretty noisy, and and some of them can benefit from teamwork (with the rules
+for it described here). Martial Artists can punch above their weight here if
+they have the Power Blow special skill, which can double their ST or Basic Lift
+for one attempt.&lt;/p&gt;
+
+&lt;p&gt;We then get rules for various types of Lifting And Dragging, Throwing heavy
+objects, Bashing doors and chests to destroy them, or just using leverage to
+Force their locks. And yes, a small paragraph on Bending Bars to complete the
+classic list of AD&amp;amp;D physical feats.&lt;/p&gt;
+
+&lt;p&gt;A box here also gives us rules for bridging hazards (i.e, tossing a rope to your
+buddies after crossing a chasm so they have an easier time) and running away
+from combat.&lt;/p&gt;
+
+&lt;h2 id=&quot;traps-and-hazards&quot;&gt;Traps and Hazards&lt;/h2&gt;
+
+&lt;p&gt;Another very important segment, this tells you how PCs can detect and deal with
+traps.&lt;/p&gt;
+
+&lt;p&gt;Classical traps are all about the Traps skill, which probably gets rolled with
+the most different attributes out of all the skills in the game. Make a
+Perception-based roll to detect a trap, a DX-based roll to disarm (or rearm!)
+it, and a IQ-based roll if you want to remove and steal the thing, assuming it’s
+portable in the first place.&lt;/p&gt;
+
+&lt;p&gt;From there we get to interesting variants. &lt;strong&gt;Tricks&lt;/strong&gt; are non-mechanical “traps”
+like strategically-positioned mirrors or illusions, which require different
+traits to detect. Sometimes the trap is a glob of harmful &lt;strong&gt;gunk&lt;/strong&gt; sitting where
+the PCs might touch it, including inside a potion bottle, and this requires
+stuff like Alchemy, Poisons, or Hazardous Materials to detect and deal
+with. Then you have &lt;strong&gt;evil runes&lt;/strong&gt; that damage any who enter their range, which
+take Thaumatology to distinguish from grafitti and usually &lt;em&gt;can’t&lt;/em&gt; be disarmed
+by means other than sending in the Barbarian to tank them.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Curses&lt;/strong&gt; work similarly, but they cover larger areas, have more varied
+effects, and can be detected, identified, and cleansed by properly trained
+priests.&lt;/p&gt;
+
+&lt;h2 id=&quot;looting&quot;&gt;Looting&lt;/h2&gt;
+
+&lt;p&gt;Finally, after you’ve explored the dungeon, dealt with its traps, and fought its
+monsters (see next chapter!), it’s time to loot!&lt;/p&gt;
+
+&lt;p&gt;Looting the &lt;em&gt;bodies&lt;/em&gt; (or restrained prisoners) is done with the Search
+skill, and as far as I know this is the &lt;em&gt;only&lt;/em&gt; use for that skill - as seen
+above, secret doors require Observation and traps require Traps, which is
+something that can trip up newbies. This lets the PCs find concealed
+loot. Obvious loot is obvious and requires no tests to find.&lt;/p&gt;
+
+&lt;p&gt;There are also rules to extract valuable Dead Monster Bits, using anything from
+Poisons to Surgery depending on what the bits are. And then a note combining the
+rules on locks and traps we already saw to handle trapped and locked
+containers. You mostly use the lower of your Traps and Lockpicking, with a
+failure meaning the container stays locked and the trap goes off.&lt;/p&gt;
+
+&lt;h3 id=&quot;identifying-the-good-stuff-and-determining-value&quot;&gt;Identifying the Good Stuff and Determining Value&lt;/h3&gt;
+
+&lt;p&gt;Dungeon Fantasy doesn’t assume the PCs will automatically know what loot the
+monsters just dropped. Sure, a bag of coins is obviously valuable, but other
+things might be harder to judge. Is this a gem or a pretty pebble? Is that
+plain-looking sword actually a fine blade? Is this fur cloak ermine or rat?
+Could that colorful streak on the cave wall be a valuable ore vein? Is any of
+this stuff magical? This is where all those seemingly useless background skills
+like Connoisseur or Heraldry or Religious Ritual or Hidden Lore come into
+play. The rolls are obviously secret.&lt;/p&gt;
+
+&lt;p&gt;This section is a long list of different categories of items with the necessary
+skills to identify them, which also doubles up as a source of ideas for the GM
+to drop as treasure. We’ll see more details about that later on.&lt;/p&gt;
+
+&lt;p&gt;After you’ve identified the stuff, you can use the Merchant skill to try to
+assess its market value. This is based &lt;em&gt;on what the PC knows&lt;/em&gt;, so if they blew
+the identification roll and nailed this one, they might still get a fake figure.&lt;/p&gt;
+
+&lt;h3 id=&quot;prisoners&quot;&gt;Prisoners&lt;/h3&gt;
+
+&lt;p&gt;Quoting the book: “The spoils of victory sometimes include prisoners.” I assume
+this means the kind of prisoner the party might want to ransom later, as was the
+custom at some points in history. Or maybe someone they need to bring to
+justice, or a rescuee who didn’t really want to be rescued. Maybe just someone
+they’re going to leave tied up for a while instead of executing in cold blood. I
+wouldn’t run a campaign or play with a player who watched too much of the wrong
+kind of isekai and wanted to enslave people.&lt;/p&gt;
+
+&lt;p&gt;Anyway, manacles are ideal for restraining prisoners but the party will often
+not have access to them. Rope will do in a pinch, and this is where the
+Knot-Tying skill comes into play. Big monsters might need &lt;em&gt;a lot&lt;/em&gt; of rope, and a
+failure on the skill might mean the PCs failed to restrain their prisoner enough
+to prevent them from casting spells or using other abilities.&lt;/p&gt;
+
+&lt;h1 id=&quot;personal-impressions&quot;&gt;Personal Impressions&lt;/h1&gt;
+
+&lt;p&gt;This chapter packs an amazing amount of information in a few short pages, to the
+point where I found a bit hard to summarize it even further. Should you ever
+want to run a &lt;em&gt;non-violent&lt;/em&gt; dungeon exploration campaign, almost everything you
+need is here.&lt;/p&gt;
+
+&lt;p&gt;Those used to old-school D&amp;amp;D might notice that there aren’t any detailed
+time-keeping rules here. If you feel you need them, you can use &lt;a href=&quot;/octopus-carnival/2020/01/24/old-school-movement.html&quot;&gt;the ones I
+wrote&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Should you want to run a more traditionally violent one, keep reading to the
+next chapter.&lt;/p&gt;
+
+</description>
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        <link>https://bira.github.io/octopus-carnival/2026/12/03/dfrpg-exploits-chapter-2-2.html</link>
+        <guid isPermaLink="true">https://bira.github.io/octopus-carnival/2026/12/03/dfrpg-exploits-chapter-2-2.html</guid>
+        
+        <category>lets-read</category>
+        
+        <category>gurps</category>
+        
+        <category>dungeon-fantasy</category>
+        
+        <category>exploits</category>
+        
+        
+      </item>
     
       <item>
         <title>Let&apos;s Read DFRPG Exploits: Chapter 2, Dungeon Delving</title>
@@ -1570,191 +1821,6 @@ I’ll run into the official explanation in some other book as I go through them
         <category>dfrpg</category>
         
         <category>lets-read</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>Let&apos;s Play Hell&apos;s Rebels: Jade Irinka update 1</title>
-        <description>&lt;p&gt;An update to one of the player characters for my &lt;a href=&quot;/octopus-carnival/projects/lets-play-hells-rebels/&quot;&gt;solo Hell’s Rebels
-campaign&lt;/a&gt;. This is Jade after the end of Adventure 01, with all advancements
-in stats and gear factored in.&lt;/p&gt;
-
-&lt;p&gt;Her description and backstory remain the same and can be see in the post for her
-&lt;a href=&quot;/octopus-carnival/2026/02/24/lphr-jade-irinka.html&quot;&gt;starting version&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;Jade is more or less the backbone of the party’s combat capability, and her
-fencing prowes so far could only be matched by Adventure 01’s final boss, which
-went down to a lucky critical anyway. She’s also one of the PCs most motivated
-by an ideological opposition to fascism, tied perhaps with Rosalia. That’s not
-to say she doesn’t have personal reasons to oppose Thrune. They did a number on
-her found family back in the days of the original Ravens.&lt;/p&gt;
-
-&lt;p&gt;Her knowledge as the Sixth Raven has come in handy in a couple of spots in
-Adventure 1, but her Monster of the Week disadvantage hasn’t really come up
-yet. I’ll roll for it and prepare a suitable opponent during the early
-preparation stages for Adventure 02.&lt;/p&gt;
-
-&lt;p&gt;She started with the standard 250 points, and here at the end of Adventure 01,
-stands at 289. Yes, my point distribution policy is somewhat generous. I removed
-the “pick your own” quirk entries as I’ve never ended up using them. We’re also
-using some new house rules for skills, which are listed &lt;a href=&quot;/octopus-carnival/2026/09/22/lphr-scene-16.html&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;Over the course of the adventure she found a slightly upgraded suit of armor and
-a couple of expensive utility items, but her weapon and general approach to
-adventuring stay mostly the same.&lt;/p&gt;
-
-&lt;h2 id=&quot;character-sheet&quot;&gt;Character Sheet&lt;/h2&gt;
-
-&lt;p&gt;&lt;strong&gt;ST&lt;/strong&gt; 13 {30}; &lt;strong&gt;DX&lt;/strong&gt; 15 {100}; &lt;strong&gt;IQ&lt;/strong&gt; 12 {40}; &lt;strong&gt;HT&lt;/strong&gt; 12 {20};&lt;/p&gt;
-
-&lt;p&gt;Damage 1d/2d-1; Basic Lift 16.9kg; HP 13; Will 12; Per 12; FP 12; Basic Speed 7
-{5}; Basic Move 7;&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Advantages&lt;/strong&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Ambidexterity {5}&lt;/li&gt;
-  &lt;li&gt;Appearance (Impressive) {12}&lt;/li&gt;
-  &lt;li&gt;Born War Leader 3 {15}&lt;/li&gt;
-  &lt;li&gt;Charisma 3 {15}&lt;/li&gt;
-  &lt;li&gt;Combat Reflexes {15}&lt;/li&gt;
-  &lt;li&gt;Luck {15}&lt;/li&gt;
-  &lt;li&gt;Reputation (All the time, everyone but Thrune supporters): +1 {3}&lt;/li&gt;
-  &lt;li&gt;Weapon Adaptation (Broadsword to Fencing) {1}&lt;/li&gt;
-  &lt;li&gt;Weapon Master (Backsword) {20}&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;Disadvantages&lt;/strong&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Code of Honor (Soldier’s) {-10}&lt;/li&gt;
-  &lt;li&gt;Compulsive Generosity (12) {-5}&lt;/li&gt;
-  &lt;li&gt;Enemy (Monster of the Week, 9 or less) {-15}&lt;/li&gt;
-  &lt;li&gt;Pacifism (Cannot Harm Innocents) {-10}&lt;/li&gt;
-  &lt;li&gt;Selfless {-5}&lt;/li&gt;
-  &lt;li&gt;Sense of Duty (Adventuring Companions) {-5}&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;Skills&lt;/strong&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Acrobatics (H) DX-1 {2} - 14&lt;/li&gt;
-  &lt;li&gt;Administration (A) IQ {2} - 12&lt;/li&gt;
-  &lt;li&gt;Diplomacy (H) IQ-2 {1} - 10&lt;/li&gt;
-  &lt;li&gt;Fast-Draw (Sword) (E) DX+1 {1}&lt;sup id=&quot;fnref:1&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:1&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;1&lt;/a&gt;&lt;/sup&gt; - 16&lt;/li&gt;
-  &lt;li&gt;Fencing (A) DX+5 {20} - 20&lt;/li&gt;
-  &lt;li&gt;Gesture (E) IQ {1} - 12&lt;/li&gt;
-  &lt;li&gt;Grappling (A) DX-1 {1} - 14&lt;/li&gt;
-  &lt;li&gt;Guns (Pistol) (E) DX+1 {2} - 16&lt;/li&gt;
-  &lt;li&gt;Intelligence Analysis (H) IQ+3 {4}&lt;sup id=&quot;fnref:3&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:3&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; - 15&lt;/li&gt;
-  &lt;li&gt;Jumping (E) DX {1} - 15&lt;/li&gt;
-  &lt;li&gt;Leadership (A) IQ+5 {2}&lt;sup id=&quot;fnref:2&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:2&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;3&lt;/a&gt;&lt;/sup&gt;&lt;sup id=&quot;fnref:3:1&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:3&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; - 17&lt;/li&gt;
-  &lt;li&gt;Public Speaking (A) IQ+1 {1}&lt;sup id=&quot;fnref:2:1&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:2&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;3&lt;/a&gt;&lt;/sup&gt; - 13&lt;/li&gt;
-  &lt;li&gt;Savoir-Faire (High Society) (E) IQ {1} - 12&lt;/li&gt;
-  &lt;li&gt;Stealth (A) DX-1 {1} - 14&lt;/li&gt;
-  &lt;li&gt;Strategy (H) IQ+2 {2}&lt;sup id=&quot;fnref:2:2&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:2&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;3&lt;/a&gt;&lt;/sup&gt; - 14&lt;/li&gt;
-  &lt;li&gt;Tactics (H) IQ+2 {2}&lt;sup id=&quot;fnref:2:3&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:2&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;3&lt;/a&gt;&lt;/sup&gt; - 14&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;Loadout&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;$47482.00, 12.4412kg. No Encumbrance.&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Backsword: sw+1 cut or thr+1 imp. Basket hilt gives DR4 to the hand and allows
-a Hilt Punch. $550, 1.5kg&lt;/li&gt;
-  &lt;li&gt;Pouch: Carries 1.5kg of small items. $10, 0.1kg.
-    &lt;ul&gt;
-      &lt;li&gt;Coins:
-        &lt;ul&gt;
-          &lt;li&gt;1 x Piece of Eight $50, 0.0012kg.&lt;/li&gt;
-          &lt;li&gt;2 x Silver Coin $20, 0.01kg.&lt;/li&gt;
-          &lt;li&gt;7 x Copper Coin $1, 0.01kg.&lt;/li&gt;
-        &lt;/ul&gt;
-      &lt;/li&gt;
-      &lt;li&gt;1 x Blessed Paper $400, 0kg.&lt;/li&gt;
-      &lt;li&gt;2 x Healing Potion, Minor: Heals 1d HP. $120, 0.25kg&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Clothing: $0, 1kg.&lt;/li&gt;
-  &lt;li&gt;Armor: Suit of armor enchanted with Fortify 1.
-    &lt;ul&gt;
-      &lt;li&gt;Head : Light Leather, DR 2. $113, 0.75kg.&lt;/li&gt;
-      &lt;li&gt;Body: Light Leather, DR 2. $403, 3.15kg.&lt;/li&gt;
-      &lt;li&gt;Arms: Light Leather, DR 2. $175, 1.5kg.&lt;/li&gt;
-      &lt;li&gt;Hands: Light Leather, DR 2. $55, 0.3kg.&lt;/li&gt;
-      &lt;li&gt;Legs: Light Cloth, DR 2. $287, 2.25kg.&lt;/li&gt;
-      &lt;li&gt;Feet: Light Leather, DR 2. $117, 1.05kg.&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Headband of Strengthening Will +1 : Bronze circlet that grants +1 Will when
-worn $20035, 0.25kg.&lt;/li&gt;
-  &lt;li&gt;Ring of Swimming: Grants Amphibious but &lt;em&gt;not&lt;/em&gt; Gills while worn. $25000, 0kg.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;Combat&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;Assumes no encumbrance.&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Defenses&lt;/strong&gt;
-    &lt;ul&gt;
-      &lt;li&gt;Dodge: 11&lt;/li&gt;
-      &lt;li&gt;Parry (Backsword): 14F&lt;/li&gt;
-      &lt;li&gt;Parry (Grappling): 11F&lt;/li&gt;
-      &lt;li&gt;DR: 4 on skull, 0 on eyes, 6 in sword hand, 2 everywhere else.&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Control Maximum: 13
-    &lt;ul&gt;
-      &lt;li&gt;1 to 6: -2&lt;/li&gt;
-      &lt;li&gt;7 to 12: -4&lt;/li&gt;
-      &lt;li&gt;13 to 18: -6&lt;/li&gt;
-      &lt;li&gt;19 to 25: -8&lt;/li&gt;
-      &lt;li&gt;26 or more: -12&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Attacks&lt;/strong&gt;
-    &lt;ul&gt;
-      &lt;li&gt;Backsword (20): 2d+5 cut or 1d+3 imp, Reach 1.&lt;/li&gt;
-      &lt;li&gt;Hilt Punch (15): 1d cr, Reach C.&lt;/li&gt;
-      &lt;li&gt;Grappling (14): 1d ctrl, Reach C.
-        &lt;ul&gt;
-          &lt;li&gt;One-handed grab (14): 1d-2 ctrl, Reach C.&lt;/li&gt;
-        &lt;/ul&gt;
-      &lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
-  &lt;ol&gt;
-    &lt;li id=&quot;fn:1&quot; role=&quot;doc-endnote&quot;&gt;
-      &lt;p&gt;+1 from Combat Reflexes &lt;a href=&quot;#fnref:1&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
-    &lt;/li&gt;
-    &lt;li id=&quot;fn:3&quot; role=&quot;doc-endnote&quot;&gt;
-      &lt;p&gt;+2 from Charisma &lt;a href=&quot;#fnref:3&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt; &lt;a href=&quot;#fnref:3:1&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;sup&gt;2&lt;/sup&gt;&lt;/a&gt;&lt;/p&gt;
-    &lt;/li&gt;
-    &lt;li id=&quot;fn:2&quot; role=&quot;doc-endnote&quot;&gt;
-      &lt;p&gt;+3 from Born War Leader &lt;a href=&quot;#fnref:2&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt; &lt;a href=&quot;#fnref:2:1&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;sup&gt;2&lt;/sup&gt;&lt;/a&gt; &lt;a href=&quot;#fnref:2:2&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;sup&gt;3&lt;/sup&gt;&lt;/a&gt; &lt;a href=&quot;#fnref:2:3&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;sup&gt;4&lt;/sup&gt;&lt;/a&gt;&lt;/p&gt;
-    &lt;/li&gt;
-  &lt;/ol&gt;
-&lt;/div&gt;
-</description>
-        <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-        <link>https://bira.github.io/octopus-carnival/2026/10/13/lphr-jade-irinka-02.html</link>
-        <guid isPermaLink="true">https://bira.github.io/octopus-carnival/2026/10/13/lphr-jade-irinka-02.html</guid>
-        
-        <category>gurps</category>
-        
-        <category>dungeon-fantasy</category>
-        
-        <category>character</category>
-        
-        <category>lets-play</category>
-        
-        <category>hells-rebels</category>
         
         
       </item>
