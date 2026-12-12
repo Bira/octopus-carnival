@@ -6,9 +6,309 @@
 </description>
     <link>https://bira.github.io/octopus-carnival/</link>
     <atom:link href="https://bira.github.io/octopus-carnival/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 06 Dec 2026 21:37:28 +0000</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 21:37:28 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 01:31:10 +0000</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:31:10 +0000</lastBuildDate>
     <generator>Jekyll v3.10.0</generator>
+    
+      <item>
+        <title>Let&apos;s Read DFRPG Exploits, Chapter 3: Fighting</title>
+        <description>&lt;p&gt;This post is part of a series! Click &lt;a href=&quot;/octopus-carnival/projects/lets-read-dfrpg/&quot;&gt;here&lt;/a&gt; to see the rest.&lt;/p&gt;
+
+&lt;h1 id=&quot;introduction&quot;&gt;Introduction&lt;/h1&gt;
+
+&lt;p&gt;In the previous chapter we read all about what happens before, during and after
+a dungeon delve… with one notable exception. It might have seemed like we were
+dancing around the part where you actually fight those dungeon monsters.&lt;/p&gt;
+
+&lt;p&gt;That’s because we kinda were, because the book doesn’t want to repeat
+itself. This game follows the time-honored traditions of both GURPS and other
+games in the Dungeon Fantasy genre and gives the combat rules their own
+chapter. Which we will read now.&lt;/p&gt;
+
+&lt;p&gt;The chapter opens up with a remark that dungeon delvers fight a lot. Monsters in
+the dungeon, villains in town, and maybe even each other if they’re the type to
+argue over loot. It also says something similar to what I said in the previous
+paragraph - the combat chapter is beefy because the game has every possible
+muscle-powered weapon and must also deal with magic and other abilities.&lt;/p&gt;
+
+&lt;h1 id=&quot;calm-before-the-storm&quot;&gt;Calm Before the Storm&lt;/h1&gt;
+
+&lt;p&gt;This section is about what happens before the fight. It’s the GM’s
+responsibility to set the scene, which will determine not just the flavor of the
+narration but also a whole bunch of practical details. How sudden is the fight?
+Are the characters being ambushed, or do they have time to draw their weapons,
+negotiate, or even set an ambush themselves before violence breaks out? How far
+apart are the PCs and enemies? What’s the terrain like?&lt;/p&gt;
+
+&lt;h2 id=&quot;what-were-you-doing&quot;&gt;What Were You Doing?&lt;/h2&gt;
+
+&lt;p&gt;This is about, well, what the PCs were doing before combat broke out. It advises
+the group to not only set a marching order as described in Chapter 2, but also
+write down what the character is holding in their hands, if they’re wearing
+armor, and if they’re maintaining any spells. Since mapping takes up both of a
+character’s hands and most light sources also need to be held, this is
+important, and it means not everyone will be “armed and ready” if a fight
+suddenly breaks out during exploration.&lt;/p&gt;
+
+&lt;p&gt;If the party is attacked while camping, then only the watch-keeper will be up
+and armed, while everyone else starts out lying down, unarmed but fully
+armored. Yes, there’s a little box here explaining that sleeping in armor is
+easy once you’re used to it, and that the PCs are definitely used to it,
+paranoid munchkins that they are.&lt;/p&gt;
+
+&lt;p&gt;The GM is incentivized to periodically ask what the PCs are doing, especially
+when they enter a new location. These decisions stick if a fight breaks out soon
+after, as they can help determine the group’s initial situation and positions.&lt;/p&gt;
+
+&lt;h2 id=&quot;surprise-attacks&quot;&gt;Surprise Attacks&lt;/h2&gt;
+
+&lt;p&gt;The classic section about determining surprise that every dungeon fantasy game
+has. Before a fight starts, one or both parties can try to “achieve surprise”
+and ambush the other if they’re in a place where stealth is possible, and if
+they either detect that “someone is coming” or are being actively sneaky on
+general principle.&lt;/p&gt;
+
+&lt;p&gt;If only one side tries to achieve surprise, they roll their worst Stealth
+vs. the other group’s best Hearing, Vision, or Observation. If both try at the
+same time, they both roll their worst Per-based Stealth to speed things up a
+bit. In both cases the winner achieves surprise - and in the second, a tie means
+both groups are surprised.&lt;/p&gt;
+
+&lt;p&gt;If the delvers sent scouts ahead, you only count them while making the above
+rolls, and the party has a few advantages when setting up an ambush.&lt;/p&gt;
+
+&lt;p&gt;When a group surprises another, everyone on the surprised side suffers Mental
+Stun, a condition described in a box here. Being stunned is very bad, since you
+can’t act until you recover. Being attacked while stunned is &lt;em&gt;worse&lt;/em&gt; as you have
+a -4 to your defenses. Recovering from mental stun requires succeeding at an IQ
+roll at the end of your turns, with failure meaning you’re still stunned and
+must try again next turn. The stun caused by surprise has a cumulative +1 bonus
+to this roll, though a competent ambush might still end the fight before you can
+recover.&lt;/p&gt;
+
+&lt;h1 id=&quot;combat-maps&quot;&gt;Combat Maps&lt;/h1&gt;
+
+&lt;p&gt;DFRPG uses hex maps with one-inch hexes. A hex represents one yard in the map
+(or 1 meter if you’re a metric fan like me), and is used as both a measure of
+distance and of movement. Fractional hexes, like those cut in half by straight
+walls, are counted as full hexes for rules purposes: combatants can stand and
+move through them normally. You can move through an ally’s hex, though this
+slows you down, and you cannot stand on or move through any hex fully occupied
+by an obstacle.&lt;/p&gt;
+
+&lt;p&gt;You need a miniature or marker to represent each character, and the only
+requirement here is that it must have an identifiable “front”. Facing matters!
+If your token is facing the 12 on a clock, its front are the hexes covering the
+area from 9 to 3, the back is 5-7, and the left and right flanks are 7-9 and 3-5
+respectively. Maybe it’s easier to post the illustration here than to try to
+describe it:&lt;/p&gt;
+
+&lt;figure class=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://bira.github.io/octopus-carnival/assets/dfrpg-exploits-facing.png&quot;/&gt;
+  &lt;figcaption&gt;
+    Facing diagram for Dungeon Fantasy combat maps.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;All PCs occupy one hex, but large monsters might occupy more. Initial
+positioning during a fight is determined by the GM’s judgment based on what the
+party was doing before the fight and on whether there is surprise (see above).&lt;/p&gt;
+
+&lt;h1 id=&quot;combat-turn-sequence&quot;&gt;Combat Turn Sequence&lt;/h1&gt;
+
+&lt;p&gt;GURPS and DFRPG combat rounds take exactly 1 second, and in fact the game always
+uses “second” instead of “round”. Everyone gets 1 opportunity to act per second,
+and that’s their &lt;strong&gt;turn&lt;/strong&gt;. Your turn starts when you choose a maneuver and ends
+after you’ve finished resolving its movement and dice rolls. Lingering effects
+from a maneuver (like defensive penalties) last until you chose another
+maneuver.&lt;/p&gt;
+
+&lt;p&gt;Characters act in order of Basic Speed from highest to lowest, which is why
+those fractions are important. Ties are broken by DX, and if that’s still a tie
+you roll randomly and use the result for the rest of the fight.&lt;/p&gt;
+
+&lt;h1 id=&quot;maneuvers&quot;&gt;Maneuvers&lt;/h1&gt;
+
+&lt;p&gt;Just like some games have lists of specific actions, GURPS and DFRPG have lists
+of maneuvers. As mentioned above, you choose one whenever your turn
+starts. Defending yourself from attacks is not a maneuver, but the maneuver you
+choose can affect your defenses or even take them away in some cases. Movement
+&lt;em&gt;is&lt;/em&gt; part of a maneuver. Some allow no movement, some allow a 1-hex Step, and
+others allow a full move equal to your Move score.&lt;/p&gt;
+
+&lt;p&gt;There are also some free actions that don’t take up a maneuver, and can be done
+in addition to whatever maneuver you chose. Talking is a free action! So is
+dropping stuff you’re holding, maintaining or cancelling a spell, and playing
+dead, should you need it.&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Do Nothing&lt;/strong&gt; is exactly that. It allows normal defenses but no
+movement. Most combatants are considered to have chosen this one before their
+first action in a fight.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Move&lt;/strong&gt; lets you move your full Move score, and defend yourself normally, but
+doesn’t let you do anything else. &lt;strong&gt;Move and Attack&lt;/strong&gt; lets you attack at the
+end of your Move, but since you’re trying to do 2-3 things at the same time in
+the space of a second, you get penalties to all of them.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Change Posture&lt;/strong&gt; is what you need to do to shift from a prone position to
+sitting or kneeling and from there to standing, or vice-versa. Non-standing
+postures penalize your defenses.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Aim&lt;/strong&gt; and &lt;strong&gt;Feint&lt;/strong&gt; make your next ranged or melee attack easier,
+respectively. Aiming a ranged weapon for a second adds its Accuracy to your
+next attack roll with it, but your aim gets spoiled if you’re forced to defend
+yourself before firing. Feinting lets you roll a quick contest of weapon skill
+against your opponent and penalizes their next defense roll by your margin of
+victory.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Attack&lt;/strong&gt; and &lt;strong&gt;All-Out-Attack&lt;/strong&gt; do what you expect. Attack lets you take a
+Step either before or after the attack, and defend yourself
+normally. All-Out-Attack lets you run forward a bit further before attacking
+and gives you a choice between three awesome bonuses. However, it doesn’t let
+you defend yourself at all until your next turn.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;All-Out-Defense&lt;/strong&gt; is the opposite of All-Out-Attack: give up your attacks
+this turn for a choice of big defensive bonuses.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Ready&lt;/strong&gt; and &lt;strong&gt;Concentrate&lt;/strong&gt; are what you use to perform actions that aren’t
+attacks during a fight. They’re for primarily physical and mental actions,
+respectively. Drawing weapons, taking a potion from your potion belt, casting
+spells, using social skills mid-fight, performing first aid, and so
+on. Tasks that take longer than one second will require multiple successive
+maneuvers.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;strong&gt;Wait&lt;/strong&gt; is your maneuver of choice for “overwatch” type actions. You specify
+a condition and a maneuver you’ll take if that condition happens before your
+next turn. If the condition happens, you interrupt the normal turn sequence to
+execute the maneuver. This is for stuff like “I’ll shoot the first person to
+enter this area”, “I’ll pull the lever as soon as anyone takes a step toward
+me”, “I’ll brace against a charge”, and so on. If the condition doesn’t
+happen, you end up doing nothing that turn.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h1 id=&quot;movement&quot;&gt;Movement&lt;/h1&gt;
+
+&lt;p&gt;A Step lets you move 1 hex in any direction, and turn to face any direction
+before or after that movement. Most maneuvers grant a Step.&lt;/p&gt;
+
+&lt;p&gt;Both Move and Move And Attack give you “movement points” equal to your Move
+score, letting you cover more ground. Forward movement over flat ground costs 1
+point per hex. Moving sideways or backwards costs more, as does moving over some
+types of difficult terrain.&lt;/p&gt;
+
+&lt;p&gt;Moving through an ally’s space costs 1 extra movement point. You can step &lt;em&gt;into&lt;/em&gt;
+an enemy’s space at no extra cost, but moving through that space requires you to
+either bowl over the enemy or evade them, which is a quick context of DX if the
+foe is trying to stop you. If you fail, you stop in the enemy’s space.&lt;/p&gt;
+
+&lt;p&gt;Choosing Move in two or more consecutive turns lets you Sprint, which gives you
++1 movement point over your normal amount.&lt;/p&gt;
+
+&lt;p&gt;Characters and monsters who are zoomy enough to have Move scores over 10 get
+extra benefits from stepping and sprinting, increasing those values by the
+“tens” place of their Move. Someone with a 2-hex Step can step forward, attack,
+and step back again for example.&lt;/p&gt;
+
+&lt;h1 id=&quot;attacking&quot;&gt;Attacking&lt;/h1&gt;
+
+&lt;p&gt;Attacks can be melee or ranged, as is traditional. Both follow the same basic
+procedure, though the details differ a bit. This procedure requires three dice
+rolls: an &lt;strong&gt;attack roll&lt;/strong&gt; to see if you have a chance to hit, a &lt;strong&gt;defense roll&lt;/strong&gt;
+from your target to see if you &lt;em&gt;actually&lt;/em&gt; hit, and a &lt;strong&gt;damage roll&lt;/strong&gt; if your
+attack lands. If you have multiple attacks per turn for whatever reason, you
+resolve them one at a time.&lt;/p&gt;
+
+&lt;p&gt;A critical success on the attack roll is a critical hit, and a critical failure
+is a critical miss. They always hit or miss, respectively (no need to roll
+defense), and let you roll on the appropriate table for additional effects.&lt;/p&gt;
+
+&lt;p&gt;All attack rolls are modified by the target’s Size Modifier, hit location, and
+by any adverse visibility conditions (darkenss, fog, and so on). Ranged attacks
+also have to contend with range penalties, but are aided by your weapon’s
+Accuracy if you Aim before attacking or if you are an Heroic Archer.&lt;/p&gt;
+
+&lt;p&gt;Hit location is relatively simple. Targetting the torso doesn’t modify your
+roll, and smaller body parts give progressively bigger penalties. You can also
+trust Lady Luck and target a random part, which means you don’t get a penalty to
+hit but have to take whatever result the random roll gives you.&lt;/p&gt;
+
+&lt;p&gt;After this we get to a looong list of special circumstances for both Melee and
+Ranged attacks, including the unarmed combat and grappling rules (which are more
+reasonable than D&amp;amp;D 3.5’s), as well as rules for grenades and explosions. I’m
+not going into detail about those unless someone asks, though I have been happy
+to have the rules on hand when the situations came up.&lt;/p&gt;
+
+&lt;h1 id=&quot;defending&quot;&gt;Defending&lt;/h1&gt;
+
+&lt;p&gt;A success on an attack roll means your attack will hit unless your target does
+something about it. That something is an &lt;em&gt;active defense&lt;/em&gt; whose success is
+determined by a defense roll.&lt;/p&gt;
+
+&lt;p&gt;There are three active defenses: Dodge, Parry, and Block. The first one
+represents trying to get out of the way of an attack and is based on your Basic
+Speed. The second one represents deflecting the attack with a weapon, and is
+based on weapon skill. And the third one is interposing a shield between
+yourself and the attack, based on the Shield skill.&lt;/p&gt;
+
+&lt;p&gt;Everyone who is both aware of an attack and not incapacitated in some way gets
+an active defense against it. Parry and Block require a ready weapon or shield,
+but they are likely to have better scores and a shield also increases all your
+defenses just from being there. You get one Block per turn, and multiple parries
+have increasing penalties. Dodge will likely have a lower score, but it’s always
+available and multiple dodges aren’t penalized.&lt;/p&gt;
+
+&lt;p&gt;Against a melee attack, you can choose to Retreat, taking a Step back and
+gaining a bonus to your roll. This bonus is larger when dodging or parrying
+using certain specific skills (like the ones for fencing swords or
+Karate). Against a ranged attack, you can choose to Dodge and Drop, throwing
+yourself to the ground for a big bonus to Dodge. Hopefully that also lands you
+behind cover.&lt;/p&gt;
+
+&lt;p&gt;Parrying and blocking chain weapons like flails or the kusari is difficult
+because they wrap around the weapon or shield. Parrying an unarmed attack with a
+weapon can give you a free shot at the attacking limb if you succeed.&lt;/p&gt;
+
+&lt;h1 id=&quot;close-combat&quot;&gt;Close Combat&lt;/h1&gt;
+
+&lt;p&gt;This is a set of special circumstances that affect both attack and defense. It’s
+what happens when both combatants are occupying the &lt;em&gt;same&lt;/em&gt; hex. Generally
+speaking, only weapons that have a C in their reach column back in the equipment
+table can be used normally for either attack or defense. Others are useless!
+Shields cannot be used to block but provide a Defense Bonus, and also hinder
+their user’s attacks.&lt;/p&gt;
+
+&lt;p&gt;You must be in Close Combat to grapple someone. More than two people can be in
+close combat in the same hex for those fun Big Ball of Violence moments.&lt;/p&gt;
+
+&lt;h1 id=&quot;lets-stop-here&quot;&gt;Let’s Stop Here&lt;/h1&gt;
+
+&lt;p&gt;Whelp, I think this is enough text for a full post. Coming up next: damage!&lt;/p&gt;
+
+</description>
+        <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+        <link>https://bira.github.io/octopus-carnival/2026/12/11/dfrpg-exploits-chapter-3-1.html</link>
+        <guid isPermaLink="true">https://bira.github.io/octopus-carnival/2026/12/11/dfrpg-exploits-chapter-3-1.html</guid>
+        
+        <category>lets-read</category>
+        
+        <category>dungeon-fantasy</category>
+        
+        <category>exploits</category>
+        
+        <category>gurps</category>
+        
+        
+      </item>
     
       <item>
         <title>Let&apos;s Read DFRPG Exploits: Chapter 2, Part 2</title>
@@ -1947,50 +2247,6 @@ Power Item. $8200, 0.75kg.&lt;/li&gt;
         <category>lets-play</category>
         
         <category>hells-rebels</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>Let&apos;s Read DFRPG Adventurers: Appendices</title>
-        <description>&lt;p&gt;Chapter 7 was the last proper chapter in the book but we still have a bit to go
-through. The first thing here are a pair of sample characters, each taking up a
-page.&lt;/p&gt;
-
-&lt;p&gt;We have &lt;strong&gt;Grükuk Kzaash&lt;/strong&gt;, a Half-Orc Knight. Personality-wise, she’s a
-honorable mercenary, if more than a bit short-tempered. Mechanically, she goes
-for breadth over depth, taking Extra Attack 1 instead of Weapon Master and
-carrying both a shield and a brace of weapons fit for all occasions. She has a
-Dwarven flail, a kukri for enemies who are resistant to crushing damage, and a
-pair of silver-coated brass knuckles for enemies who are vulnerable to that. No
-swords, though, as she thinks they’re overrated.&lt;/p&gt;
-
-&lt;p&gt;The other one is &lt;strong&gt;Francesco Zombani&lt;/strong&gt;, who already knows all the zombie jokes
-related to his name and asks that you don’t make any. He’s a former cloistered
-monk who decided to travel the world on a quest to atone for a grave sin. What
-sin is that? He’s not actually sure. He’s the robe-and-staff kind of cleric, a
-poor combatant but an excellent spellcaster.&lt;/p&gt;
-
-&lt;p&gt;After these two we get to the book’s Index, and if you never beheld the index of
-a GURPS book you don’t know what joy is. This is a match for any textbook index,
-and leaps and bounds above almost anything else you might find in RPG
-books. There are also separate indexes for Advantages, Disadvantages, and
-Skills.&lt;/p&gt;
-
-&lt;p&gt;We end the book with a one-page ad for Ogre 6th Edition, and a four-page
-character sheet that has enough space to hold almost everything you need in
-play. Including that price list for magical healing in town I mentioned in the
-gear chapter.&lt;/p&gt;
-</description>
-        <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-        <link>https://bira.github.io/octopus-carnival/2026/10/20/dfrpg-adventurers-appendix.html</link>
-        <guid isPermaLink="true">https://bira.github.io/octopus-carnival/2026/10/20/dfrpg-adventurers-appendix.html</guid>
-        
-        <category>dungeon-fantasy</category>
-        
-        <category>gurps</category>
-        
-        <category>lets-read</category>
         
         
       </item>
