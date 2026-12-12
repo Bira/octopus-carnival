@@ -70,6 +70,10 @@ number of people have heard about it.
 
 - **Chapter 2: Dungeon Delving**:
   - [Part 1: Things to do in Town][25]
+  - [Part 2: Things to do in the Dungeon (other than fighting)][26]
+
+- **Chapter 3: Fighting**
+  - [Part 1: Starting the fight, Surprise, Attacking and Defending][27]
 
 
 [1]: {{ "/2026/07/02/wir-dungeon-fantasy-intro.html" | relative_url }}
@@ -97,3 +101,5 @@ number of people have heard about it.
 [23]: {{ "/2026/11/01/dfrpg-exploits-introduction.html" | relative_url }}
 [24]: {{ "/2026/11/05/dfrpg-exploits-chapter-1.html" | relative_url }}
 [25]: {{ "/2026/11/20/dfrpg-exploits-chapter-2.html" | relative_url }}
+[26]: {{ "/2026/12/03/dfrpg-exploits-chapter-2-2.html" | relative_url }}
+[27]: {{ "/2026/11/11/dfrpg-exploits-chapter-3-1.html" | relative_url }}
